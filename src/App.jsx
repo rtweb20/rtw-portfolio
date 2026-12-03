@@ -123,7 +123,18 @@ function BrowserPreview({ project, className = '' }) {
       <span className="browser-url">{project.url.replace('https://', '')}</span>
       <a className="browser-open" href={project.url} target="_blank" rel="noreferrer" aria-label={`Abrir ${project.titulo} en otra pestaña`}>↗</a>
     </div>}
-    <img src={project.imagen} alt={`Captura del sitio ${project.titulo}`} loading="lazy" />
+    {project.video ? (
+      <video
+        aria-label={`Video de ${project.titulo}`}
+        controls
+        playsInline
+        preload="none"
+        poster={project.imagen}
+        src={project.video}
+      />
+    ) : (
+      <img src={project.imagen} alt={`Captura del sitio ${project.titulo}`} loading="lazy" />
+    )}
   </div>;
 }
 
@@ -138,8 +149,8 @@ function ProjectCard({ project, index = 0 }) {
         <h3>{project.titulo}</h3>
         <p className="project-description">{project.descripcion}</p>
       </div>
-      <a className="text-link" href={project.url || project.imagen} target="_blank" rel="noreferrer">
-        {project.url ? 'Ver sitio' : 'Ver captura'} <span aria-hidden="true">↗</span>
+      <a className="text-link" href={project.url || project.video || project.imagen} target="_blank" rel="noreferrer">
+        {project.url ? 'Ver sitio' : project.video ? 'Abrir video' : 'Ver captura'} <span aria-hidden="true">↗</span>
       </a>
     </div>
   </article>;

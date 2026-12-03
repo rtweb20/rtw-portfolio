@@ -106,6 +106,7 @@ h1 em, .section-heading h2 em, .page-intro h1 em { color: var(--blue); font-fami
 .project-image-link:hover .browser-preview { transform: translateY(-2px); border-color: var(--line-dark); }
 .project-image-link:hover .browser-preview > img { transform: scale(1.025); }
 .browser-preview--capture > img { object-fit: contain; background: #101010; }
+.browser-preview > video { display: block; width: 100%; aspect-ratio: 17 / 9; object-fit: contain; background: #101010; }
 .project-meta { padding-top: 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 18px; }
 .project-category { margin-bottom: 7px; color: var(--muted); font-size: 11px; }
 .project-category span { padding-inline: 3px; }
