@@ -33,7 +33,7 @@ export const projects = [
     categoria: 'Webs',
     rubro: 'Gastronomía',
     descripcion: 'Sitio para una hamburguesería con carta digital y acceso a pedidos.',
-    imagen: '/assets/projects/hamburguesa-bandido.webp',
+    imagen: '/assets/projects/download.webp',
   },
   {
     id: 'blessed',
@@ -41,7 +41,7 @@ export const projects = [
     categoria: 'Sistemas',
     rubro: 'Barbería',
     descripcion: 'Panel de gestión para registrar cortes y consultar resúmenes diarios, pagos semanales y propinas.',
-    imagen: '/assets/projects/blessed.webp',
+    imagen: '/assets/projects/download (1).webp',
   },
 ];
 
