@@ -118,11 +118,11 @@ function Header() {
 
 function BrowserPreview({ project, className = '' }) {
   return <div className={`browser-preview ${className}`}>
-    <div className="browser-bar" aria-hidden="true">
-      <span className="browser-dots"><i /><i /><i /></span>
+    {project.url && <div className="browser-bar">
+      <span className="browser-dots" aria-hidden="true"><i /><i /><i /></span>
       <span className="browser-url">{project.url.replace('https://', '')}</span>
       <a className="browser-open" href={project.url} target="_blank" rel="noreferrer" aria-label={`Abrir ${project.titulo} en otra pestaña`}>↗</a>
-    </div>
+    </div>}
     <img src={project.imagen} alt={`Captura del sitio ${project.titulo}`} loading="lazy" />
   </div>;
 }
@@ -130,7 +130,7 @@ function BrowserPreview({ project, className = '' }) {
 function ProjectCard({ project, index = 0 }) {
   return <article data-reveal style={{ '--reveal-delay': `${Math.min(index * 90, 270)}ms` }} className={`project-card project-card--${index % 2 ? 'wide' : 'standard'}`}>
     <div className="project-image-link">
-      <BrowserPreview project={project} />
+      <BrowserPreview project={project} className={project.url ? '' : 'browser-preview--capture'} />
     </div>
     <div className="project-meta">
       <div>
@@ -138,7 +138,9 @@ function ProjectCard({ project, index = 0 }) {
         <h3>{project.titulo}</h3>
         <p className="project-description">{project.descripcion}</p>
       </div>
-      <a className="text-link" href={project.url} target="_blank" rel="noreferrer">Ver sitio <span aria-hidden="true">↗</span></a>
+      <a className="text-link" href={project.url || project.imagen} target="_blank" rel="noreferrer">
+        {project.url ? 'Ver sitio' : 'Ver captura'} <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </article>;
 }

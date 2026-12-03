@@ -2,7 +2,7 @@
  * Proyectos reales del portafolio RTW.
  * Para sumar una web, copiá un objeto, completá sus campos y pegá el bloque
  * dentro del arreglo. Las categorías admitidas se derivan de estos datos.
- * No agregues proyectos sin autorización o sin una demo pública comprobable.
+ * Si el proyecto se muestra solo con una captura, omití el campo url.
  */
 export const projects = [
   {
@@ -26,6 +26,22 @@ export const projects = [
     url: 'https://limpieza-tienda.onrender.com',
     destacado: true,
     tecnologias: ['Catálogo online', 'Tienda digital'],
+  },
+  {
+    id: 'hamburguesa-bandido',
+    titulo: 'Hamburguesa Bandido',
+    categoria: 'Webs',
+    rubro: 'Gastronomía',
+    descripcion: 'Sitio para una hamburguesería con carta digital y acceso a pedidos.',
+    imagen: '/assets/projects/hamburguesa-bandido.webp',
+  },
+  {
+    id: 'blessed',
+    titulo: 'Blessed',
+    categoria: 'Sistemas',
+    rubro: 'Barbería',
+    descripcion: 'Panel de gestión para registrar cortes y consultar resúmenes diarios, pagos semanales y propinas.',
+    imagen: '/assets/projects/blessed.webp',
   },
 ];
 
