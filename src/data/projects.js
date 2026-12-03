@@ -6,6 +6,15 @@
  */
 export const projects = [
   {
+  id: 'quiero-pizza',
+  titulo: 'Quiero Pizza',
+  categoria: 'Webs',
+  rubro: 'Gastronomía',
+  descripcion: 'Sitio para una pizzería con acceso a pedidos e información del local.',
+  imagen: '/assets/projects/quiero-pizza.webp',
+  video: '/assets/projects/quiero-pizza.mp4',
+},
+  {
     id: 'mon-parfum',
     titulo: 'Mon-Parfum',
     categoria: 'Catálogos',
